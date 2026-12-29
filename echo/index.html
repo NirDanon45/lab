@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>URL parameters</title>
+</head>
+<body>
+  <h1>URL parameters</h1>
+  <pre id="params"></pre>
+  <noscript>Enable JavaScript to display URL parameters.</noscript>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    document.getElementById('params').textContent =
+      Array.from(params, ([key, value]) => `${key}: ${value}`).join('\n') || 'No URL parameters.';
+  </script>
+</body>
+</html>
